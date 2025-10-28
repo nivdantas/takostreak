@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+html {
+  background-color: #f0eeec;
+}
+#root {
+  min-height: 100dvh;
+  font-family: 'Inclusive Sans';
+}
+
+@theme {
+  --color-tako-100: #f5d3c4;
+  --color-tako-200: #f5c0a9;
+  --color-tako-300: #f6a286;
+  --color-tako-400: #f98062;
+  --color-tako-500: #fc562c;
+  --color-tako-600: #7a1800;
+  --color-tako-700: #410600;
+  --color-tako-800: #2d0500;
+}
+
+body {
+  @apply m-0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}

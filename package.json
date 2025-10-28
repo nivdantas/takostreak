@@ -1,0 +1,16 @@
+{
+  "name": "takostreak-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "scripts": {
+    "dev:backend": "cd apps/backend && bun run --watch index.ts",
+    "dev:frontend": "cd apps/frontend && bun run dev",
+    "dev": "bun run dev:backend & bun run dev:frontend"
+  }
+}
