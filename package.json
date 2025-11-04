@@ -9,8 +9,11 @@
     "@types/bun": "latest"
   },
   "scripts": {
-    "dev:backend": "cd apps/backend && bun run --watch index.ts",
+    "dev:backend": "cd apps/backend/src && bun run --watch index.ts",
     "dev:frontend": "cd apps/frontend && bun run dev",
     "dev": "bun run dev:backend & bun run dev:frontend"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
   }
 }
