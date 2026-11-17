@@ -1,27 +1,28 @@
-import express, { Router } from "express";
+import express from "express";
 import { OAuth2Client } from "google-auth-library";
-import type { NextFunction, Request, Response } from "express";
+import { config } from "../config";
+import type { Request, Response } from "express";
 
 const router = express.Router();
-router.post("/", (req: Request, res: Response, next: NextFunction) => {
-  res.header("Access-Control-Allow-Origin", "http://localhost:3000");
-  res.header("Referrer-Policy", "no-referrer-when-downgrade");
 
-  const redirectUrl = "http://127.0.0.1:8000/oauth";
-  const oauth = new OAuth2Client(
-    process.env.CLIENT_ID,
-    process.env.CLIENT_SECRET,
-    redirectUrl,
+export const googleClient = () =>
+  new OAuth2Client(
+    config.googleClientId,
+    config.googleClientSecret,
+    `${config.publicUrl}/oauth`,
   );
 
-  const authorizeUrl = oauth.generateAuthUrl({
-    access_type: "offline",
-    scope: "https://www.googleapis.com/auth/userinfo.profile openid email",
-    prompt: "consent",
+/** Returns the Google consent screen address for the web app to open. */
+router.post("/", (_req: Request, res: Response) => {
+  if (!config.googleClientId || !config.googleClientSecret)
+    return res.status(503).json({ error: "Google sign-in isn't set up on this server." });
+  res.json({
+    url: googleClient().generateAuthUrl({
+      access_type: "online",
+      scope: ["openid", "email", "profile"],
+      prompt: "select_account",
+    }),
   });
-
-  res.json({ url: authorizeUrl });
 });
-
 
 export default router;

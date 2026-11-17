@@ -1,20 +1,48 @@
-import { Link } from "@tanstack/react-router";
+import { Link } from '@tanstack/react-router'
+import { session } from '../../../api/api'
+import type { ReactNode } from 'react'
+import SiteControls from '@/components/ui/SiteControls'
 
-const Header = () => {
+/** Shared top bar. `minimal` drops the account links; children add page actions. */
+const Header = ({
+  minimal = false,
+  children,
+}: {
+  minimal?: boolean
+  children?: ReactNode
+}) => {
+  const signedIn = Boolean(session.get())
   return (
-    <header className="grid grid-cols-3 items-center justify-items-center font-bold">
-      <div className="col-2 px-12 py-3 mt-2 flex items-center gap-5 rounded-2xl drop-shadow-md bg-[#f6f4f4]">
-        <img src="/takoLogo.png" alt="Tako Logo" width={70} height={70} />
-        <h1 className="text-5xl bg-linear-to-b from-tako-100 to-tako-300 inline-block text-transparent bg-clip-text">
-          tako
-        </h1>
-      </div>
-      <div className="justify-self-end flex items-center gap-10 mr-5">
-      <Link to="/login" className="text-tako-700 text-2xl">Login</Link>
-      <Link to="/register" className="text-white text-2xl bg-tako-700 px-8 py-3 rounded-2xl">Sign Up</Link>
+    <header className="site-header">
+      <div className="container nav-inner">
+        <Link to="/" className="wordmark" aria-label="Tako, home">
+          <img src="/tako-256.png" alt="" width={40} height={40} />
+          <span>
+            tako<i>.</i>
+          </span>
+        </Link>
+        <nav aria-label="Account">
+          {children}
+          {!minimal && signedIn && (
+            <Link to="/app" className="button button-small">
+              Open Tako
+            </Link>
+          )}
+          {!minimal && !signedIn && (
+            <>
+              <Link to="/login" className="nav-link">
+                Login
+              </Link>
+              <Link to="/register" className="button button-small">
+                Sign up
+              </Link>
+            </>
+          )}
+          <SiteControls />
+        </nav>
       </div>
     </header>
-  );
-};
+  )
+}
 
-export default Header;
+export default Header

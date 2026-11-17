@@ -1,42 +1,125 @@
+import { Link } from '@tanstack/react-router'
+import StreakDemo from './StreakDemo'
+import TakoPet from '@/components/ui/TakoPet'
+import Reveal from '@/components/ui/Reveal'
+
+const promises = [
+  [
+    'Any streak',
+    'Reading, water, practice, rest. If you can do it today, Tako can count it.',
+  ],
+  [
+    'Any time',
+    'One check-in a day keeps a streak alive. It takes a single tap.',
+  ],
+  [
+    'Thought for you',
+    'A habit tracker that stays small and friendly, so showing up is the easy part.',
+  ],
+]
+
 const Main = () => {
   return (
-    <main className="mt-20 grid grid-cols-5 px-50">
-      <h1 className="text-tako-800 text-7xl  col-span-3 font-semibold leading-36 max-w-[11ch]">
-        Build Takoish Streaks
-      </h1>
-      <div className="bg-white col-span-2 size-[517px] shadow-2xs"></div>
-      <h2 className="text-tako-800 text-6xl col-span-5 font-medium text-center mt-20">
-        Streaks thought for you.
-      </h2>
-      <h3 className="text-neutral-600 text-4xl col-span-5 text-center mt-10 leading-20">
-        Track any streaks, anytime, achieve all your goals with a habit tracker
-        that was thought for you.
-      </h3>
-      <div className="col-span-5 bg-white rounded-2xl h-130 mt-10 mb-25 flex relative">
-        <div className="flex gap-2 absolute">
-          <img
-            src="/close.svg"
-            alt="Close Button"
-            className="size-4 mt-3 ml-3"
-          ></img>
-          <img
-            src="/maximize.svg"
-            alt="Maximize Button"
-            className="size-4 mt-3"
-          ></img>
-          <img
-            src="/minimize.svg"
-            alt="Minimize Button"
-            className="size-4 mt-3"
-          ></img>
-        </div>
-        <div className="w-2xl h-28 bg-tako-100 rounded-2xl self-center m-auto flex items-center justify-center">
-          <p className="text-tako-800 text-4xl text-center px-6 py-3">
-            🐙 1 streak towards your dreams
+    <main id="top">
+      <section className="hero container">
+        <div className="hero-copy">
+          <p className="eyebrow">Habit streaks / one day at a time</p>
+          <h1>
+            <span className="hero-line">
+              <span>Build</span>
+            </span>
+            <span className="hero-line">
+              <em>takoish</em>
+            </span>
+            <span className="hero-line">
+              <span>
+                streaks<i>.</i>
+              </span>
+            </span>
+          </h1>
+          <p className="lead">
+            Track any streak, any time, and reach your goals with a habit
+            tracker that was thought for you.
           </p>
+          <div className="actions">
+            <Link to="/register" className="button">
+              Start a streak <span aria-hidden="true">→</span>
+            </Link>
+            <Link to="/login" className="text-link">
+              I already have an account
+            </Link>
+          </div>
         </div>
-      </div>
+        <div className="hero-pet">
+          <span className="pet-halo" aria-hidden="true" />
+          <TakoPet label="Poke Tako" />
+          <p className="eyebrow">Tako / poke me</p>
+        </div>
+      </section>
+
+      <section className="section container">
+        <Reveal>
+          <div className="section-label">
+            <span>01 / Try it</span>
+            <span aria-hidden="true">↓</span>
+          </div>
+          <div className="split">
+            <h2>
+              Streaks <em>thought for you.</em>
+            </h2>
+            <p className="lead">
+              Check today off and watch the week fill in. This is a
+              demonstration with sample habits; nothing is saved.
+            </p>
+          </div>
+          <StreakDemo />
+        </Reveal>
+      </section>
+
+      <section className="section container">
+        <Reveal>
+          <div className="section-label">
+            <span>02 / How it works</span>
+            <span aria-hidden="true">↓</span>
+          </div>
+          <ul className="facts">
+            {promises.map(([title, body], index) => (
+              <li key={title} data-sound-hover="tick">
+                <span className="fact-label">0{index + 1}</span>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </section>
+
+      <footer className="site-footer">
+        <div className="container">
+          <Reveal>
+            <h2>
+              One day <em>at a time.</em>
+            </h2>
+            <Link to="/register" className="button button-light">
+              Start a streak <span aria-hidden="true">→</span>
+            </Link>
+          </Reveal>
+          <div className="footer-bottom">
+            <span>© {new Date().getFullYear()} TakoStreak</span>
+            <div>
+              <a
+                href="https://github.com/nivdantas/takostreak"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Source ↗
+              </a>
+              <a href="#top">Back to top ↑</a>
+            </div>
+          </div>
+        </div>
+      </footer>
     </main>
-  );
-};
-export default Main;
+  )
+}
+export default Main
