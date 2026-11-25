@@ -1,0 +1,753 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0744C210A3863C3CDA09EF50 /* InstrumentSerif-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5ABC874BCAE74BB258C5121F /* InstrumentSerif-Regular.ttf */; };
+		080B99FA2A9D7275931CEF50 /* TodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B209D249CD830E57E5AB0FD /* TodayWidget.swift */; };
+		093A08C8601E244F677CA2C7 /* OFL-InstrumentSerif.txt in Resources */ = {isa = PBXBuildFile; fileRef = 3CF8419E6452406DBCE1002E /* OFL-InstrumentSerif.txt */; };
+		1357024A01807025832D5AFE /* TakoKit in Frameworks */ = {isa = PBXBuildFile; productRef = E8362BDAEEBE6BD9D76E94C6 /* TakoKit */; };
+		24C74E4877DFB9771E9B1434 /* Geist-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A712F3B1524BFCA36FA83608 /* Geist-Variable.ttf */; };
+		307F1CE6FCD41BFF1F490FEA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDAAE5A1B1E1E55D6950B800 /* Theme.swift */; };
+		33C139A604D9CB4DECE41773 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E8AEDD0CA2D24512A01E0940 /* PrivacyInfo.xcprivacy */; };
+		36AB7CDA20F8318B063BDDA4 /* HabitDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA96AD018D9400CEE856FC0 /* HabitDetailScreen.swift */; };
+		44F7BB08F1BD4EF7AB53D23F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA89EA622B1D7DF88A447E93 /* Assets.xcassets */; };
+		50EAA59D8FBDA609D2BA7992 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 064F4E0883438E436C421652 /* SettingsView.swift */; };
+		55F5024B2B06E331B1FD55BF /* HabitEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E06BF7A2EF9568D662B7971 /* HabitEditorScreen.swift */; };
+		6FA0E0E751EEAEDCC5AB1050 /* TakoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 78F14A7A4434DA350A3EE091 /* TakoKit */; };
+		79FC67F325692E9F048B65B8 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B4CDC4F7092BB57D28DE14 /* AppModel.swift */; };
+		82CF5C63B6871A33890FF4C2 /* TodayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A935E56E5B51C07A95D1383 /* TodayScreen.swift */; };
+		90812F14EBACAD8B0186BF75 /* WidgetRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C04D52DD0F9A0F03B28C4C2 /* WidgetRefresh.swift */; };
+		92EBE50DBEFE975650AF639A /* GeistMono-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6BA2EBF368D6A5A2C65C308F /* GeistMono-Variable.ttf */; };
+		936E6073E39C6774722308E9 /* InstrumentSerif-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AC16B5D81B85DBAFC241D0D7 /* InstrumentSerif-Italic.ttf */; };
+		9484ECC5F919AEDF6A3D6F56 /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 879380091D3E43F31D255EAF /* Reminders.swift */; };
+		9517048ED363A71D5EF2F24D /* OFL-Geist.txt in Resources */ = {isa = PBXBuildFile; fileRef = 18E2DE95E14A934CD365FBB7 /* OFL-Geist.txt */; };
+		9E6C9A92A538E942C920D672 /* FriendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263D65A62CA99A2A9193A031 /* FriendsView.swift */; };
+		9FD5777D6C7D2A435B86F2AD /* CompanionAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE8A30F84F74E7C4B20BAD6 /* CompanionAccount.swift */; };
+		A1253E8B0C798BC107EEB4BB /* TakoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A830D5F0917A74B5471F12B /* TakoView.swift */; };
+		A2117CD9C3C84E2F5C401DE1 /* HabitHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2202E64C9A9246CE93BEF6FD /* HabitHistory.swift */; };
+		A301BEF8A690111379664BC1 /* CheckInHabit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39DC14F148C69808981B8CF1 /* CheckInHabit.swift */; };
+		A854737F2E84F2DD99498D34 /* CompanionAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE8A30F84F74E7C4B20BAD6 /* CompanionAccount.swift */; };
+		ABA3D4A00BD8740EE2423F62 /* HabitCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E384AA012DD6D8609503D4A1 /* HabitCard.swift */; };
+		B3888B71BA018A390033FF98 /* WidgetTako.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23A6B7623B36137CB0CA6A8F /* WidgetTako.swift */; };
+		B3B8AD4E88CC2759922667FE /* TakoStreakApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C0C629F3CA3493C901BD3E9 /* TakoStreakApp.swift */; };
+		BAE00C10BE3888B3EC8D9EF8 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B0D15F4DB634D849942253 /* AuthView.swift */; };
+		CCD2237D2D32E3BB0B086C67 /* TakoShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92AFFDAECA9F4D35A0FF203D /* TakoShortcuts.swift */; };
+		CCE4880D26729259974A026F /* ArchivedHabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CAE925F0CF47E124F1E96F /* ArchivedHabitsView.swift */; };
+		D11C1F39FA211A5524826D98 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8EA26A4DD5A808D3F8B02078 /* PrivacyInfo.xcprivacy */; };
+		D1C300FEA63B53FC096E052E /* TakoWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B513173F6D9BB43F9EDE8AC7 /* TakoWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E8C6124057A3A9D78C1F69E7 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A671F5373C80EB52B55C92E /* Feedback.swift */; };
+		F599DC7910A50FEC14613CCF /* CheckInHabit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39DC14F148C69808981B8CF1 /* CheckInHabit.swift */; };
+		F78D4AB474583A27904EFAD6 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F4EED8E7F5E2E07C3D8EE07 /* RootView.swift */; };
+		FC031AD4A532BDACFAD13150 /* HabitCheckIns.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74ACDE5CBC95ACFA3F68765E /* HabitCheckIns.swift */; };
+		FF3C46B2AA96BD5CA710BE5C /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = F55D8F4926C6F44E167067B4 /* Platform.swift */; };
+		FF993902E8AFC70A17ABB21B /* ProfileSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1F15594650D9CF7C02457C /* ProfileSettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B08205878D37AA75CB2F0E62 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2BE42455665A550B2E176A7C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E29F8864B63DB2B00444BE10;
+			remoteInfo = TakoWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E09547C8695CC1F33D53DD17 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D1C300FEA63B53FC096E052E /* TakoWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		064F4E0883438E436C421652 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		0C04D52DD0F9A0F03B28C4C2 /* WidgetRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRefresh.swift; sourceTree = "<group>"; };
+		18E2DE95E14A934CD365FBB7 /* OFL-Geist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Geist.txt"; sourceTree = "<group>"; };
+		2202E64C9A9246CE93BEF6FD /* HabitHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitHistory.swift; sourceTree = "<group>"; };
+		23A6B7623B36137CB0CA6A8F /* WidgetTako.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetTako.swift; sourceTree = "<group>"; };
+		263D65A62CA99A2A9193A031 /* FriendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendsView.swift; sourceTree = "<group>"; };
+		39DC14F148C69808981B8CF1 /* CheckInHabit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInHabit.swift; sourceTree = "<group>"; };
+		3CF8419E6452406DBCE1002E /* OFL-InstrumentSerif.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-InstrumentSerif.txt"; sourceTree = "<group>"; };
+		3F4EED8E7F5E2E07C3D8EE07 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4277CF2CFA05FF484C1F02D4 /* TakoKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TakoKit; path = Packages/TakoKit; sourceTree = SOURCE_ROOT; };
+		4DD26471EDE94753F660A7DB /* TakoStreak.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TakoStreak.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		58B0D15F4DB634D849942253 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		5A671F5373C80EB52B55C92E /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
+		5ABC874BCAE74BB258C5121F /* InstrumentSerif-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "InstrumentSerif-Regular.ttf"; sourceTree = "<group>"; };
+		5B1F15594650D9CF7C02457C /* ProfileSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSettingsView.swift; sourceTree = "<group>"; };
+		5B209D249CD830E57E5AB0FD /* TodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidget.swift; sourceTree = "<group>"; };
+		5C0C629F3CA3493C901BD3E9 /* TakoStreakApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakoStreakApp.swift; sourceTree = "<group>"; };
+		6BA2EBF368D6A5A2C65C308F /* GeistMono-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GeistMono-Variable.ttf"; sourceTree = "<group>"; };
+		74ACDE5CBC95ACFA3F68765E /* HabitCheckIns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitCheckIns.swift; sourceTree = "<group>"; };
+		7A935E56E5B51C07A95D1383 /* TodayScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayScreen.swift; sourceTree = "<group>"; };
+		879380091D3E43F31D255EAF /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		8A830D5F0917A74B5471F12B /* TakoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakoView.swift; sourceTree = "<group>"; };
+		8EA26A4DD5A808D3F8B02078 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		92AFFDAECA9F4D35A0FF203D /* TakoShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakoShortcuts.swift; sourceTree = "<group>"; };
+		9E06BF7A2EF9568D662B7971 /* HabitEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitEditorScreen.swift; sourceTree = "<group>"; };
+		A1B4CDC4F7092BB57D28DE14 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A2CAE925F0CF47E124F1E96F /* ArchivedHabitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchivedHabitsView.swift; sourceTree = "<group>"; };
+		A712F3B1524BFCA36FA83608 /* Geist-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Geist-Variable.ttf"; sourceTree = "<group>"; };
+		AC16B5D81B85DBAFC241D0D7 /* InstrumentSerif-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "InstrumentSerif-Italic.ttf"; sourceTree = "<group>"; };
+		B513173F6D9BB43F9EDE8AC7 /* TakoWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TakoWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDAAE5A1B1E1E55D6950B800 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		DAE8A30F84F74E7C4B20BAD6 /* CompanionAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionAccount.swift; sourceTree = "<group>"; };
+		E384AA012DD6D8609503D4A1 /* HabitCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitCard.swift; sourceTree = "<group>"; };
+		E8AEDD0CA2D24512A01E0940 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F55D8F4926C6F44E167067B4 /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
+		FA89EA622B1D7DF88A447E93 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FDA96AD018D9400CEE856FC0 /* HabitDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDetailScreen.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A5C37E6679FDA13B2F60C1E0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FA0E0E751EEAEDCC5AB1050 /* TakoKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE5A46ED07D844AED434B2CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1357024A01807025832D5AFE /* TakoKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03C9B78E3305264F1023D91A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5A671F5373C80EB52B55C92E /* Feedback.swift */,
+				879380091D3E43F31D255EAF /* Reminders.swift */,
+				0C04D52DD0F9A0F03B28C4C2 /* WidgetRefresh.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		0735CFD52BE4438E7931CD19 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A2CAE925F0CF47E124F1E96F /* ArchivedHabitsView.swift */,
+				5B1F15594650D9CF7C02457C /* ProfileSettingsView.swift */,
+				064F4E0883438E436C421652 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		09C0C8F1C5D9A6AFBB8FD77F /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				F55D8F4926C6F44E167067B4 /* Platform.swift */,
+				BDAAE5A1B1E1E55D6950B800 /* Theme.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		112E2A701508D53D9DEBDDAF /* TakoStreak */ = {
+			isa = PBXGroup;
+			children = (
+				893AFE2526AAE70A33E95EB6 /* App */,
+				E1E8AF4BCA67B1D064FCC052 /* Design */,
+				E8C1806F815EFDA771E08EC5 /* Features */,
+				26F4A8161CE25EA5177E7B7E /* Resources */,
+				03C9B78E3305264F1023D91A /* Services */,
+				09C0C8F1C5D9A6AFBB8FD77F /* Support */,
+			);
+			path = TakoStreak;
+			sourceTree = "<group>";
+		};
+		26F4A8161CE25EA5177E7B7E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FA89EA622B1D7DF88A447E93 /* Assets.xcassets */,
+				8EA26A4DD5A808D3F8B02078 /* PrivacyInfo.xcprivacy */,
+				F312B4A2EC3D06A04DA924E4 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2AF000100AB436B0DED3482C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4DD26471EDE94753F660A7DB /* TakoStreak.app */,
+				B513173F6D9BB43F9EDE8AC7 /* TakoWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2CD74B1A704055DA2C0A00AA /* Habit */ = {
+			isa = PBXGroup;
+			children = (
+				74ACDE5CBC95ACFA3F68765E /* HabitCheckIns.swift */,
+				FDA96AD018D9400CEE856FC0 /* HabitDetailScreen.swift */,
+				9E06BF7A2EF9568D662B7971 /* HabitEditorScreen.swift */,
+				2202E64C9A9246CE93BEF6FD /* HabitHistory.swift */,
+			);
+			path = Habit;
+			sourceTree = "<group>";
+		};
+		454581F80D5C0272E3B4D7DF = {
+			isa = PBXGroup;
+			children = (
+				80C77C6B6D7C6A6BB8160043 /* Packages */,
+				7DB15B1D89B218F96C4EAF5A /* Shared */,
+				112E2A701508D53D9DEBDDAF /* TakoStreak */,
+				9BE2C8F4A99BD9B9388179F9 /* TakoWidgets */,
+				2AF000100AB436B0DED3482C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7DB15B1D89B218F96C4EAF5A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				39DC14F148C69808981B8CF1 /* CheckInHabit.swift */,
+				DAE8A30F84F74E7C4B20BAD6 /* CompanionAccount.swift */,
+				92AFFDAECA9F4D35A0FF203D /* TakoShortcuts.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		80C77C6B6D7C6A6BB8160043 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				4277CF2CFA05FF484C1F02D4 /* TakoKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		8910FF7543AA121C14ADC762 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				E384AA012DD6D8609503D4A1 /* HabitCard.swift */,
+				7A935E56E5B51C07A95D1383 /* TodayScreen.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		893AFE2526AAE70A33E95EB6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A1B4CDC4F7092BB57D28DE14 /* AppModel.swift */,
+				3F4EED8E7F5E2E07C3D8EE07 /* RootView.swift */,
+				5C0C629F3CA3493C901BD3E9 /* TakoStreakApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9BE2C8F4A99BD9B9388179F9 /* TakoWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				E8AEDD0CA2D24512A01E0940 /* PrivacyInfo.xcprivacy */,
+				5B209D249CD830E57E5AB0FD /* TodayWidget.swift */,
+				23A6B7623B36137CB0CA6A8F /* WidgetTako.swift */,
+			);
+			path = TakoWidgets;
+			sourceTree = "<group>";
+		};
+		A8B880C4260D72CD5C26F855 /* Friends */ = {
+			isa = PBXGroup;
+			children = (
+				263D65A62CA99A2A9193A031 /* FriendsView.swift */,
+			);
+			path = Friends;
+			sourceTree = "<group>";
+		};
+		E1E8AF4BCA67B1D064FCC052 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				8A830D5F0917A74B5471F12B /* TakoView.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		E8C1806F815EFDA771E08EC5 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				EDB41C996B3A19EA6A63BFC0 /* Auth */,
+				A8B880C4260D72CD5C26F855 /* Friends */,
+				2CD74B1A704055DA2C0A00AA /* Habit */,
+				0735CFD52BE4438E7931CD19 /* Settings */,
+				8910FF7543AA121C14ADC762 /* Today */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		EDB41C996B3A19EA6A63BFC0 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				58B0D15F4DB634D849942253 /* AuthView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		F312B4A2EC3D06A04DA924E4 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				A712F3B1524BFCA36FA83608 /* Geist-Variable.ttf */,
+				6BA2EBF368D6A5A2C65C308F /* GeistMono-Variable.ttf */,
+				AC16B5D81B85DBAFC241D0D7 /* InstrumentSerif-Italic.ttf */,
+				5ABC874BCAE74BB258C5121F /* InstrumentSerif-Regular.ttf */,
+				18E2DE95E14A934CD365FBB7 /* OFL-Geist.txt */,
+				3CF8419E6452406DBCE1002E /* OFL-InstrumentSerif.txt */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E29F8864B63DB2B00444BE10 /* TakoWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96BB2E86174033F9AAB052F6 /* Build configuration list for PBXNativeTarget "TakoWidgets" */;
+			buildPhases = (
+				EF8AEB50C68FABB0B332900B /* Sources */,
+				7CF989B85C09530AEF8234AA /* Resources */,
+				A5C37E6679FDA13B2F60C1E0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TakoWidgets;
+			packageProductDependencies = (
+				78F14A7A4434DA350A3EE091 /* TakoKit */,
+			);
+			productName = TakoWidgets;
+			productReference = B513173F6D9BB43F9EDE8AC7 /* TakoWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EE6E6E25F8ED30F25E023EE3 /* TakoStreak */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 676070ACEAB7AF5304089ABB /* Build configuration list for PBXNativeTarget "TakoStreak" */;
+			buildPhases = (
+				14DE847E5F2AB26145B881C1 /* Check release API URL */,
+				E06004B98FC41B828435A881 /* Sources */,
+				494B4BEABCA973664C1B54E3 /* Resources */,
+				DE5A46ED07D844AED434B2CC /* Frameworks */,
+				E09547C8695CC1F33D53DD17 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7688CEF39366E331FFDF6586 /* PBXTargetDependency */,
+			);
+			name = TakoStreak;
+			packageProductDependencies = (
+				E8362BDAEEBE6BD9D76E94C6 /* TakoKit */,
+			);
+			productName = TakoStreak;
+			productReference = 4DD26471EDE94753F660A7DB /* TakoStreak.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2BE42455665A550B2E176A7C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E29F8864B63DB2B00444BE10 = {
+						ProvisioningStyle = Automatic;
+					};
+					EE6E6E25F8ED30F25E023EE3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3239FB53D41BCDCFFA1376C8 /* Build configuration list for PBXProject "TakoStreak" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 454581F80D5C0272E3B4D7DF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4ADE74AA8B22B94734308FE9 /* XCLocalSwiftPackageReference "Packages/TakoKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2AF000100AB436B0DED3482C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE6E6E25F8ED30F25E023EE3 /* TakoStreak */,
+				E29F8864B63DB2B00444BE10 /* TakoWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		494B4BEABCA973664C1B54E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44F7BB08F1BD4EF7AB53D23F /* Assets.xcassets in Resources */,
+				24C74E4877DFB9771E9B1434 /* Geist-Variable.ttf in Resources */,
+				92EBE50DBEFE975650AF639A /* GeistMono-Variable.ttf in Resources */,
+				936E6073E39C6774722308E9 /* InstrumentSerif-Italic.ttf in Resources */,
+				0744C210A3863C3CDA09EF50 /* InstrumentSerif-Regular.ttf in Resources */,
+				9517048ED363A71D5EF2F24D /* OFL-Geist.txt in Resources */,
+				093A08C8601E244F677CA2C7 /* OFL-InstrumentSerif.txt in Resources */,
+				D11C1F39FA211A5524826D98 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CF989B85C09530AEF8234AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33C139A604D9CB4DECE41773 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		14DE847E5F2AB26145B881C1 /* Check release API URL */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Check release API URL";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"${CONFIGURATION}\" = Release ]; then\n  case \"${TAKO_API_URL}\" in\n    https://?*) ;;\n    *) printf '%s\\n' 'error: Set TAKO_API_URL to the production HTTPS backend.' >&2; exit 1 ;;\n  esac\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E06004B98FC41B828435A881 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79FC67F325692E9F048B65B8 /* AppModel.swift in Sources */,
+				CCE4880D26729259974A026F /* ArchivedHabitsView.swift in Sources */,
+				BAE00C10BE3888B3EC8D9EF8 /* AuthView.swift in Sources */,
+				F599DC7910A50FEC14613CCF /* CheckInHabit.swift in Sources */,
+				A854737F2E84F2DD99498D34 /* CompanionAccount.swift in Sources */,
+				E8C6124057A3A9D78C1F69E7 /* Feedback.swift in Sources */,
+				9E6C9A92A538E942C920D672 /* FriendsView.swift in Sources */,
+				ABA3D4A00BD8740EE2423F62 /* HabitCard.swift in Sources */,
+				FC031AD4A532BDACFAD13150 /* HabitCheckIns.swift in Sources */,
+				36AB7CDA20F8318B063BDDA4 /* HabitDetailScreen.swift in Sources */,
+				55F5024B2B06E331B1FD55BF /* HabitEditorScreen.swift in Sources */,
+				A2117CD9C3C84E2F5C401DE1 /* HabitHistory.swift in Sources */,
+				FF3C46B2AA96BD5CA710BE5C /* Platform.swift in Sources */,
+				FF993902E8AFC70A17ABB21B /* ProfileSettingsView.swift in Sources */,
+				9484ECC5F919AEDF6A3D6F56 /* Reminders.swift in Sources */,
+				F78D4AB474583A27904EFAD6 /* RootView.swift in Sources */,
+				50EAA59D8FBDA609D2BA7992 /* SettingsView.swift in Sources */,
+				CCD2237D2D32E3BB0B086C67 /* TakoShortcuts.swift in Sources */,
+				B3B8AD4E88CC2759922667FE /* TakoStreakApp.swift in Sources */,
+				A1253E8B0C798BC107EEB4BB /* TakoView.swift in Sources */,
+				307F1CE6FCD41BFF1F490FEA /* Theme.swift in Sources */,
+				82CF5C63B6871A33890FF4C2 /* TodayScreen.swift in Sources */,
+				90812F14EBACAD8B0186BF75 /* WidgetRefresh.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF8AEB50C68FABB0B332900B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A301BEF8A690111379664BC1 /* CheckInHabit.swift in Sources */,
+				9FD5777D6C7D2A435B86F2AD /* CompanionAccount.swift in Sources */,
+				080B99FA2A9D7275931CEF50 /* TodayWidget.swift in Sources */,
+				B3888B71BA018A390033FF98 /* WidgetTako.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7688CEF39366E331FFDF6586 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E29F8864B63DB2B00444BE10 /* TakoWidgets */;
+			targetProxy = B08205878D37AA75CB2F0E62 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F2915E87E7B356790E42AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TAKO_API_URL = "";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		207EF518A91329822298B10C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = TakoWidgets/TakoWidgets.entitlements;
+				INFOPLIST_FILE = TakoWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.takostreak.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		49DE967FD3C8EF530CA9AAF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TakoStreak/TakoStreak.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TakoStreak/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.takostreak;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6495C81AA0503BC0E3E3D955 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TakoStreak/TakoStreak.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TakoStreak/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.takostreak;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8F469BD2818F4F1CEDD1B3D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = TakoWidgets/TakoWidgets.entitlements;
+				INFOPLIST_FILE = TakoWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.takostreak.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B9CF19E088BDCA297786D755 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TAKO_API_URL = "http://localhost:8000";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3239FB53D41BCDCFFA1376C8 /* Build configuration list for PBXProject "TakoStreak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9CF19E088BDCA297786D755 /* Debug */,
+				0F2915E87E7B356790E42AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		676070ACEAB7AF5304089ABB /* Build configuration list for PBXNativeTarget "TakoStreak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49DE967FD3C8EF530CA9AAF4 /* Debug */,
+				6495C81AA0503BC0E3E3D955 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		96BB2E86174033F9AAB052F6 /* Build configuration list for PBXNativeTarget "TakoWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F469BD2818F4F1CEDD1B3D6 /* Debug */,
+				207EF518A91329822298B10C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4ADE74AA8B22B94734308FE9 /* XCLocalSwiftPackageReference "Packages/TakoKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TakoKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		78F14A7A4434DA350A3EE091 /* TakoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TakoKit;
+		};
+		E8362BDAEEBE6BD9D76E94C6 /* TakoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TakoKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2BE42455665A550B2E176A7C /* Project object */;
+}

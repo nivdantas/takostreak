@@ -1,0 +1,23 @@
+{
+  "friends": [
+    {
+      "id": 1,
+      "username": "Ana"
+    }
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "from": {
+        "id": 1,
+        "username": "Ana"
+      },
+      "habit": {
+        "name": "Drink water",
+        "emoji": "💧",
+        "goal": 8,
+        "unit": "glasses"
+      }
+    }
+  ]
+}

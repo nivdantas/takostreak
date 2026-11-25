@@ -6,5 +6,5 @@ export const Route = createFileRoute('/login')({
 })
 
 function RouteComponent() {
-	return <Main />
+  return <Main />
 }

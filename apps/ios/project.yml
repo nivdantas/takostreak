@@ -1,0 +1,80 @@
+name: TakoStreak
+options:
+  minimumXcodeGenVersion: 2.40.0
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  TakoKit:
+    path: Packages/TakoKit
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+  configs:
+    Debug:
+      TAKO_API_URL: "http://localhost:8000"
+    Release:
+      TAKO_API_URL: ""
+targets:
+  TakoStreak:
+    type: application
+    platform: iOS
+    sources:
+      - path: TakoStreak
+        excludes:
+          - Info.plist
+          - TakoStreak.entitlements
+      - path: Shared
+    dependencies:
+      - package: TakoKit
+      - target: TakoWidgets
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.takostreak
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_FILE: TakoStreak/Info.plist
+        CODE_SIGN_ENTITLEMENTS: TakoStreak/TakoStreak.entitlements
+    preBuildScripts:
+      - name: Check release API URL
+        basedOnDependencyAnalysis: false
+        script: |
+          if [ "${CONFIGURATION}" = Release ]; then
+            case "${TAKO_API_URL}" in
+              https://?*) ;;
+              *) printf '%s\n' 'error: Set TAKO_API_URL to the production HTTPS backend.' >&2; exit 1 ;;
+            esac
+          fi
+  TakoWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: TakoWidgets
+        excludes:
+          - Info.plist
+          - TakoWidgets.entitlements
+      - path: Shared
+        excludes:
+          - TakoShortcuts.swift
+    dependencies:
+      - package: TakoKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.takostreak.widgets
+        INFOPLIST_FILE: TakoWidgets/Info.plist
+        CODE_SIGN_ENTITLEMENTS: TakoWidgets/TakoWidgets.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+schemes:
+  TakoStreak:
+    build:
+      targets:
+        TakoStreak: all
+    run:
+      config: Debug
+    archive:
+      config: Release

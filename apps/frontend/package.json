@@ -7,7 +7,7 @@
     "build": "vite build && tsc",
     "serve": "vite preview",
     "test": "vitest run",
-    "lint": "eslint",
+    "lint": "eslint src api && node --check public/sw.js && node --check tests/e2e.mjs",
     "format": "prettier",
     "check": "prettier --write . && eslint --fix"
   },

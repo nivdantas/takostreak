@@ -4,6 +4,7 @@ Fluffy streaks for everyone: a small habit tracker about showing up, one day at 
 
 - `apps/frontend`: React, TanStack Router, Tailwind 4 (Vite).
 - `apps/backend`: Express on Bun, with SQLite (`bun:sqlite`) and JWT sessions.
+- `apps/ios`: native SwiftUI app for iPhone, with interactive widgets and Siri Shortcuts. See the [iOS setup guide](apps/ios/README.md).
 
 ## Run it
 
@@ -24,11 +25,11 @@ The frontend calls the backend on port 8000 of the host that served the page. Se
 | `POST` | `/api/register` | Create an account (`username`, `email`, `password` of 8+ characters) |
 | `POST` | `/api/login` | Exchange email and password for a session token |
 | `GET` | `/api/user` | The signed-in user |
-| `GET` | `/api/habits?today=YYYY-MM-DD` | Habits with their streak and last seven days |
+| `GET` | `/api/habits` | Habits with their streak and recent days in the account's time zone |
 | `POST` | `/api/habits` | Add a habit (`name`) |
 | `DELETE` | `/api/habits/:id` | Remove a habit and its check-ins |
 | `PUT` / `DELETE` | `/api/habits/:id/checkins/:day` | Mark or clear a day |
-| `POST` | `/request` | Get the Google consent screen address |
+| `GET` | `/oauth/start/google` | Start Google sign-in |
 | `GET` | `/oauth` | Google's callback; returns to `/login#token=…` |
 
 Everything under `/api/habits` and `/api/user` needs `Authorization: Bearer <token>`.
@@ -41,5 +42,5 @@ Google sign-in is optional. Set `CLIENT_ID` and `CLIENT_SECRET`, and register `<
 
 ```sh
 cd apps/backend && bun test
-cd apps/frontend && bun run build && bunx eslint src api
+cd apps/frontend && bun run build && bun run lint
 ```

@@ -1,0 +1,343 @@
+{
+  "today": "2026-11-24",
+  "habits": [
+    {
+      "id": 1,
+      "name": "Drink water",
+      "emoji": "💧",
+      "position": 0,
+      "archived": false,
+      "schedule": {
+        "kind": "daily",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "target": 3
+      },
+      "goal": 8,
+      "unit": "glasses",
+      "reminderTime": "08:30",
+      "pet": {
+        "name": "Splash",
+        "color": "sky",
+        "pattern": "plain",
+        "accessory": "none",
+        "personality": "cheeky",
+        "level": 1,
+        "stage": "hatchling",
+        "total": 0,
+        "current": 0,
+        "next": 3
+      },
+      "streak": 0,
+      "best": 0,
+      "streakUnit": "day",
+      "freezes": 0,
+      "total": 0,
+      "today": {
+        "day": "2026-11-24",
+        "scheduled": true,
+        "count": 3,
+        "done": false,
+        "note": "halfway there"
+      },
+      "week": null,
+      "days": [
+        {
+          "day": "2026-11-18",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-19",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-20",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-21",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-22",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-23",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-24",
+          "count": 3,
+          "status": "pending"
+        }
+      ],
+      "milestones": [
+        {
+          "threshold": 7,
+          "reached": false
+        },
+        {
+          "threshold": 30,
+          "reached": false
+        },
+        {
+          "threshold": 100,
+          "reached": false
+        },
+        {
+          "threshold": 365,
+          "reached": false
+        }
+      ],
+      "share": {
+        "id": 1,
+        "streak": 0,
+        "best": 0,
+        "unit": "day",
+        "doneToday": false,
+        "members": [
+          {
+            "userId": 2,
+            "username": "Bia",
+            "doneToday": false,
+            "pet": {
+              "name": "Tako",
+              "color": "peach",
+              "pattern": "plain",
+              "accessory": "none",
+              "personality": "cheerful",
+              "level": 1,
+              "stage": "hatchling",
+              "total": 0,
+              "current": 0,
+              "next": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "Gym",
+      "emoji": "🏋️",
+      "position": 1,
+      "archived": false,
+      "schedule": {
+        "kind": "weekly",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "target": 3
+      },
+      "goal": 1,
+      "unit": "",
+      "reminderTime": null,
+      "pet": {
+        "name": "Tako",
+        "color": "mint",
+        "pattern": "plain",
+        "accessory": "none",
+        "personality": "cheerful",
+        "level": 2,
+        "stage": "hatchling",
+        "total": 3,
+        "current": 3,
+        "next": 7
+      },
+      "streak": 0,
+      "best": 0,
+      "streakUnit": "week",
+      "freezes": 0,
+      "total": 3,
+      "today": {
+        "day": "2026-11-24",
+        "scheduled": true,
+        "count": 1,
+        "done": true,
+        "note": ""
+      },
+      "week": {
+        "done": 2,
+        "target": 3
+      },
+      "days": [
+        {
+          "day": "2026-11-18",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-19",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-20",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-21",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-22",
+          "count": 1,
+          "status": "done"
+        },
+        {
+          "day": "2026-11-23",
+          "count": 1,
+          "status": "done"
+        },
+        {
+          "day": "2026-11-24",
+          "count": 1,
+          "status": "done"
+        }
+      ],
+      "milestones": [
+        {
+          "threshold": 4,
+          "reached": false
+        },
+        {
+          "threshold": 12,
+          "reached": false
+        },
+        {
+          "threshold": 26,
+          "reached": false
+        },
+        {
+          "threshold": 52,
+          "reached": false
+        }
+      ],
+      "share": null
+    },
+    {
+      "id": 3,
+      "name": "Read",
+      "emoji": "📚",
+      "position": 2,
+      "archived": false,
+      "schedule": {
+        "kind": "weekdays",
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "target": 3
+      },
+      "goal": 1,
+      "unit": "",
+      "reminderTime": null,
+      "pet": {
+        "name": "Tako",
+        "color": "lilac",
+        "pattern": "freckles",
+        "accessory": "none",
+        "personality": "calm",
+        "level": 1,
+        "stage": "hatchling",
+        "total": 0,
+        "current": 0,
+        "next": 3
+      },
+      "streak": 0,
+      "best": 0,
+      "streakUnit": "day",
+      "freezes": 0,
+      "total": 0,
+      "today": {
+        "day": "2026-11-24",
+        "scheduled": true,
+        "count": 0,
+        "done": false,
+        "note": ""
+      },
+      "week": null,
+      "days": [
+        {
+          "day": "2026-11-18",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-19",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-20",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-21",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-22",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-23",
+          "status": "off",
+          "count": 0
+        },
+        {
+          "day": "2026-11-24",
+          "count": 0,
+          "status": "pending"
+        }
+      ],
+      "milestones": [
+        {
+          "threshold": 7,
+          "reached": false
+        },
+        {
+          "threshold": 30,
+          "reached": false
+        },
+        {
+          "threshold": 100,
+          "reached": false
+        },
+        {
+          "threshold": 365,
+          "reached": false
+        }
+      ],
+      "share": null
+    }
+  ]
+}

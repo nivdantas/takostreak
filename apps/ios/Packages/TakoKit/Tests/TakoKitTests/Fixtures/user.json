@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "username": "Ana",
+  "email": "ana@example.com",
+  "timezone": "America/Manaus",
+  "hasPassword": true,
+  "providers": {
+    "google": false,
+    "apple": false
+  }
+}

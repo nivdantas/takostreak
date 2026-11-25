@@ -37,3 +37,10 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
+
+# Xcode and SwiftPM local files
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Local.xcconfig
